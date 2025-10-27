@@ -1,0 +1,12 @@
+<div class="container">
+  <h2>Search</h2>
+  <input type="text" [(ngModel)]="query" placeholder="Search articles..." />
+
+  <p> {{ filteredArticles.length}} posts were found</p>
+
+  <div *ngFor="let article of filteredArticles" class="articles">
+    <h3>{{ article.title }}</h3>
+    <small>{{ article.date }}</small>
+    <p>{{ article.content }}</p>
+    <hr/>
+</div>
